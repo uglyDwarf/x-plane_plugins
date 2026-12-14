@@ -49,3 +49,6 @@ hook%1:
 
         HOOK 1
 
+; get rid of executable stack linker warning
+section .note.GNU-stack noalloc noexec nowrite progbits
+

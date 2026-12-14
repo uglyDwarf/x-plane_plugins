@@ -314,7 +314,7 @@ t_instr_info byte1[256] = {
   {WRONG, true, false, no_modrm}, //0xF3
   {WRONG, true, false, no_modrm}, //0xF4
   {WRONG, true, false, no_modrm}, //0xF5
-  {WRONG, true, false, no_modrm}, //0xF6
+  {0x00, true, true, modrm_byte}, //0xF6
   {WRONG, true, false, no_modrm}, //0xF7
   {WRONG, true, false, no_modrm}, //0xF8
   {WRONG, true, false, no_modrm}, //0xF9
